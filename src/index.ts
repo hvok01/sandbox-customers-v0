@@ -10,7 +10,7 @@ async function start() {
   try {
     const app = express();
 
-    const mongo = await MongoClient.connect(process.env.MONGODB_REAL);
+    const mongo = await MongoClient.connect(process.env.MONGODB_URL);
 
     await mongo.connect();
 
